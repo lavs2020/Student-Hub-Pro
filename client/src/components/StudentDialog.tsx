@@ -53,7 +53,7 @@ export function StudentDialog({ mode, student, trigger }: StudentDialogProps) {
           </Button>
         )}
       </DialogTrigger>
-      <DialogContent className="sm:max-w-[600px] rounded-2xl flex flex-col justify-center">
+      <DialogContent className="sm:max-w-[600px] rounded-2xl">
         <DialogHeader>
           <DialogTitle className="text-2xl font-display text-primary">{title}</DialogTitle>
           <DialogDescription>{description}</DialogDescription>
